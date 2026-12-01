@@ -1,0 +1,12 @@
+# Lychee link-checker configuration for the IDSA Glossary.
+#
+# Runs in CI as a non-blocking check (see .github/workflows/pr.yml). It
+# reports broken links on every PR without failing the build.
+#
+# `exclude` takes regex patterns for links that should not be checked at
+# all, such as known-flaky or bot-blocking sites. Use it only for links
+# that are not actually broken. If a link is broken, fix or remove it.
+
+verbose = "info"
+no_progress = true
+exclude = []
