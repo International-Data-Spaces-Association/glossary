@@ -8,7 +8,7 @@ The definitions are aligned with the following sources where possible:
 - [Dataspace Protocol (DSP), release 2025-1-err2](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/2025-1-err2/), ISO/IEC FDIS 26450
 - [Decentralized Claims Protocol (DCP), version 1.0.1](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/), ISO/IEC IS 26451
 
-Terms taken from ISO/IEC IS 20151-1 are written in lower case, following ISO practice. Terms taken from the DSP are capitalized, following that specification. Where the sources use different terms for related concepts, the entries refer to each other.
+Terms taken from ISO/IEC IS 20151-1 are written in lower case, following ISO practice. Terms taken from the DSP and the DCP are capitalized, following those specifications. Where the sources use different terms for related concepts, the entries refer to each other.
 
 IDSA writes "data space" as two words. The spelling "dataspace" is kept where it is part of a term or definition taken from a source, for example in "dataspace participant" or in the name Dataspace Protocol.
 
@@ -182,6 +182,12 @@ A set of Messages and Message sequences that enables the interaction between [Pa
 
 (Source: [Dataspace Protocol 2025-1-err2, Terms and definitions](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/2025-1-err2/#terminology))
 
+### DID
+
+A decentralized identifier as defined by [Decentralized Identifiers (DIDs) v1.0](https://www.w3.org/TR/did-core/).
+
+(Source: [Decentralized Claims Protocol 1.0.1, Terminology](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/#terminology))
+
 ## E
 
 ### environment
@@ -207,6 +213,22 @@ human-based system comprising directing, overseeing and accountability
 strategies, policies, decision-making structures and accountabilities through which the organization's [governance](#governance) arrangements operate
 
 (Source: [ISO/IEC IS 20151-1](https://www.iso.org/standard/86589.html), 3.13, originally from ISO/IEC TR 38502:2017, 3.1)
+
+## H
+
+### Holder
+
+An entity that possesses a set of identity resources as defined by the [VC DataModel version of the selected profile](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/#profiles-of-the-decentralized-claims-protocol). The holder will typically be the subject of a [Verifiable Credential](#verifiable-credential).
+
+(Source: [Decentralized Claims Protocol 1.0.1, Terminology](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/#terminology))
+
+## I
+
+### Issuer
+
+An entity that asserts claims about one or more subjects by issuing a [Verifiable Credential](#verifiable-credential) to a [Holder](#holder).
+
+(Source: [Decentralized Claims Protocol 1.0.1, Terminology](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/#terminology))
 
 ## M
 
@@ -260,6 +282,14 @@ A [Participant](#participant) that offers a [Dataset](#dataset).
 
 (Source: [Dataspace Protocol 2025-1-err2, Terms and definitions](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/2025-1-err2/#terminology))
 
+## S
+
+### Subject
+
+The target of a set of claims contained in a [Verifiable Credential](#verifiable-credential) as defined by the [VC DataModel version of the selected profile](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/#profiles-of-the-decentralized-claims-protocol). In a dataspace, a subject will be a [participant](#participant).
+
+(Source: [Decentralized Claims Protocol 1.0.1, Terminology](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/#terminology))
+
 ## T
 
 ### Transfer Process
@@ -299,3 +329,29 @@ Definition to be added.
 Note: A definition for this term is still to be agreed and will be added in a future release of this glossary.
 
 See also: [Policy](#policy), [data policy](#data-policy), [access policy](#access-policy)
+
+## V
+
+### Verifiable Credential
+
+A tamper-evident credential whose authorship can be cryptographically verified as defined by the [VC DataModel version of the selected profile](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/#profiles-of-the-decentralized-claims-protocol).
+
+(Source: [Decentralized Claims Protocol 1.0.1, Terminology](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/#terminology))
+
+### Verifiable Data Registry
+
+Maintains identifiers such as [DIDs](#did) and [Verifiable Credential](#verifiable-credential) schemas in a dataspace.
+
+(Source: [Decentralized Claims Protocol 1.0.1, Terminology](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/#terminology))
+
+### Verifiable Presentation
+
+A tamper-evident presentation of information whose authorship can be cryptographically verified as defined by [VC DataModel version of the selected profile](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/#profiles-of-the-decentralized-claims-protocol).
+
+(Source: [Decentralized Claims Protocol 1.0.1, Terminology](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/#terminology))
+
+### Verifier
+
+An entity that receives a [Verifiable Credential](#verifiable-credential), optionally presented inside a [Verifiable Presentation](#verifiable-presentation) as defined by the [VC DataModel version of the selected profile](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/#profiles-of-the-decentralized-claims-protocol).
+
+(Source: [Decentralized Claims Protocol 1.0.1, Terminology](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/#terminology))
