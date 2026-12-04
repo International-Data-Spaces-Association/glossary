@@ -2,11 +2,10 @@
 
 This glossary ensures consistent terminology across the documents of the International Data Spaces Association (IDSA).
 
-The definitions are aligned with the [ISO/IEC IS 20151-1](https://www.iso.org/standard/86589.html) and the [Dataspace Protocol (2025-1 release)](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/2025-1-err1/) where possible.
+The definitions are aligned with the following sources where possible:
 
 - [ISO/IEC IS 20151-1](https://www.iso.org/standard/86589.html) Dataspace concepts and characteristics (under publication)
 - [Dataspace Protocol (DSP), release 2025-1-err2](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/2025-1-err2/), ISO/IEC FDIS 26450
-- [Decentralized Claims Protocol (DCP), version 1.0.1](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/), ISO/IEC IS 26451
 
 Terms taken from ISO/IEC IS 20151-1 are written in lower case, following ISO practice. Terms taken from the DSP are capitalized, following that specification. Where the sources use different terms for related concepts, the entries refer to each other.
 
@@ -26,7 +25,6 @@ See also: [Policy](#policy), [data policy](#data-policy), [usage policy](#usage-
 
 A concrete [Policy](#policy) associated with a specific [Dataset](#dataset) that has been agreed between the [Provider](#provider) and [Consumer](#consumer). It is a result of a [Contract Negotiation](#contract-negotiation) defining the [Policy](#policy) agreed to for a [Dataset](#dataset).
 
-(Source: ISO/IEC DIS 20151-1)
 Note 1 to entry: The policies agreed upon typically include machine-processable [access](#access-policy) and [usage policies](#usage-policy).
 
 See also: [data sharing contract](#data-sharing-contract)
@@ -97,9 +95,8 @@ See also: [Policy](#policy), [access policy](#access-policy), [usage policy](#us
 
 ### data sharing
 
-&lt;dataspace&gt; (definition of data sharing in the context of data spaces) 
+&lt;dataspace&gt; (definition of data sharing in the context of data spaces)
 
-(Source: ISO/IEC DIS 20151-1)
 access to the same data by more than one authorized entity
 
 Note 1 to entry: Use of the data can be synchronous or asynchronous.
@@ -108,7 +105,6 @@ Note 2 to entry: Data can be shared, for example, (i) by allowing access to, or 
 
 Note 3 to entry: The way in which data is shared fundamentally influences the available controls and the statements needed in a data sharing agreement.
 
-(Source: ISO/IEC 20151-1)
 (Source: [ISO/IEC IS 20151-1](https://www.iso.org/standard/86589.html), 3.6, originally from ISO/IEC 23751:2022, 3.7, modified: "or processing of" removed)
 
 ### data sharing contract
@@ -117,8 +113,6 @@ formal and legally binding agreement between [dataspace participants](#dataspace
 
 Note 1 to entry: Data sharing contracts usually contain information about access to data, including its metadata, and data use.
 
-Note 1 to entry: By being accepted to be a participant in the dataspace, the party agrees to the governance arrangements and therefore the policies of the dataspace.
-(Source: ISO/IEC 20151-1)
 Note 2 to entry: A data sharing contract is usually much more specific than a data sharing agreement which is often broader and often at an organizational level.
 
 See also: [Agreement](#agreement)
@@ -129,14 +123,12 @@ See also: [Agreement](#agreement)
 
 [environment](#environment) enabling trusted [data sharing](#data-sharing) between participating parties, based on an agreed [governance framework](#governance-framework), along with an agreed set of policies, semantic models, standardized protocols, processes, and facilitating services
 
-(Source: ISO/IEC 20151-1)
 IDSA note: ISO/IEC IS 20151-1 gives "dataspace" as the preferred term and "data space" as the admitted alternative term. IDSA deviates from this and uses "data space" as its preferred term.
 
 (Source: [ISO/IEC IS 20151-1](https://www.iso.org/standard/86589.html), 3.1)
 
 ### Data Transfer Protocol
 
-(Source: ISO/IEC 20151-1)
 A set of rules and conventions that dictate how data is transmitted over a network by defining the format, error handling, and flow control. Examples include HTTP, FTP, MQTT, and AMQP.
 
 (Source: [Dataspace Protocol 2025-1-err2, Terms and definitions](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/2025-1-err2/#terminology))
@@ -157,14 +149,12 @@ Data or a technical service that can be shared by a [Participant](#participant).
 
 Admitted alternative term: DSGA role
 
-(Source: ISO/IEC 20151-1)
 set of activities provided by one or more parties that establishes, governs, manages and enforces the technical policies and business rules of a [dataspace](#data-space)
 
 (Source: [ISO/IEC IS 20151-1](https://www.iso.org/standard/86589.html), 3.4)
 
 ### dataspace participant
 
-(Source: ISO/IEC 20151-1)
 Admitted alternative term: participant
 
 party that is acting in a [dataspace participant role](#dataspace-participant-role)
@@ -185,7 +175,6 @@ Note 1 to entry: Related activities can include auditing or observing roles that
 
 (Source: [ISO/IEC IS 20151-1](https://www.iso.org/standard/86589.html), 3.3)
 
-(Source: ISO/IEC 20151-1)
 ### Dataspace Protocol
 
 A set of Messages and Message sequences that enables the interaction between [Participant Agents](#participant-agent) in a [Dataspace](#data-space). This may require additional concepts, which are not in the scope of the specification itself.
@@ -210,14 +199,12 @@ Note 2 to entry: A label attached as a qualifier to the term environment identif
 
 human-based system comprising directing, overseeing and accountability
 
-(Source: ISO/IEC 20151-1)
 (Source: [ISO/IEC IS 20151-1](https://www.iso.org/standard/86589.html), 3.12, originally from ISO/IEC 38500:2024, 3.3)
 
 ### governance framework
 
 strategies, policies, decision-making structures and accountabilities through which the organization's [governance](#governance) arrangements operate
 
-(Source: ISO/IEC 20151-1)
 (Source: [ISO/IEC IS 20151-1](https://www.iso.org/standard/86589.html), 3.13, originally from ISO/IEC TR 38502:2017, 3.1)
 
 ## M
@@ -244,7 +231,6 @@ A member of one or more [Dataspaces](#data-space) that provides and/or consumes 
 
 See also: [dataspace participant](#dataspace-participant)
 
-Please also see [dataspace participant](#dataspace-participant) definition sourced from ISO/IEC 20151-1.
 (Source: [Dataspace Protocol 2025-1-err2, Terms and definitions](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/2025-1-err2/#terminology))
 
 ### Participant Agent
@@ -305,12 +291,10 @@ Note 2 to entry: The trust anchor can be relied on without the use of other part
 
 ## U
 
-(Source: ISO/IEC 20151-1)
 ### usage policy
 
 Definition to be added.
 
 Note: A definition for this term is still to be agreed and will be added in a future release of this glossary.
 
-(Source: ISO/IEC 20151-1)
 See also: [Policy](#policy), [data policy](#data-policy), [access policy](#access-policy)

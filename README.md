@@ -22,7 +22,6 @@ The glossary is maintained by the IDSA working groups. It follows these principl
 1. **Reuse before defining.** Where a standard or specification already defines a term, the glossary quotes that definition word for word and names the source with its version and clause. The main sources are:
    - ISO/IEC 20151-1 Dataspace concepts and characteristics
    - Dataspace Protocol (DSP), ISO/IEC 26450
-   - Decentralized Claims Protocol (DCP), ISO/IEC 26451
 2. **Explain every deviation.** Where IDSA uses a term differently from a source, the entry keeps the source definition and adds an "IDSA note" that explains where and why IDSA deviates. For example, ISO/IEC 20151-1 prefers "dataspace", while IDSA writes "data space".
 3. **Define only what is missing.** IDSA writes its own definition only where no suitable definition exists in a standard or specification. Such definitions come from the IDSA Rulebook or the IDS-RAM and name that document as the source.
 4. **Link related terms.** Where sources define related concepts with different terms, for example "Participant" in the DSP and "dataspace participant" in ISO/IEC 20151-1, the entries refer to each other.
@@ -47,7 +46,7 @@ See also: [related term](#related-term)
 (Source: [document and version](link), clause)
 ```
 
-Terms from ISO/IEC 20151-1 are written in lower case, following ISO practice. Terms from the DSP and the DCP are capitalized, following those specifications.
+Terms from ISO/IEC 20151-1 are written in lower case, following ISO practice. Terms from the DSP are capitalized, following that specification.
 
 ## Versions
 
@@ -55,7 +54,7 @@ The glossary is released together with the other IDSA documents in the Knowledge
 
 | Version | Status | Main changes |
 | --- | --- | --- |
-| 2026-4 | Current | Aligned with ISO/IEC 20151-1, DSP 2025-1-err2 and DCP 1.0.1. One entry template, corrected sources, new terms from ISO/IEC 20151-1 and the DCP. |
+| 2026-4 | Current | Aligned with ISO/IEC 20151-1 and DSP 2025-1-err2. One entry template, corrected sources, new terms from ISO/IEC 20151-1. |
 | 2026-1 | Release candidate | First version, based on ISO/IEC DIS 20151 and DSP 2025-1. |
 
 ## Contribute
