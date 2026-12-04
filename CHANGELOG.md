@@ -6,12 +6,11 @@ All notable changes to the IDSA Glossary are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). Releases are named by year and number, for example 2026-4.
 
-## [2026-4] - YYYY-MM-DD
+## [2026-4] - 2026-12-04
 
 ### Added
 
 - Terms from ISO/IEC 20151-1: environment, trust anchor and assurance
-- Terms from the Decentralized Claims Protocol (DCP) 1.0.1: DID, Holder, Issuer, Subject, Verifiable Credential, Verifiable Data Registry, Verifiable Presentation and Verifier (#12)
 - Placeholders for access policy and usage policy, with definitions to follow (#9)
 - Note 1 to entry for Agreement from the Dataspace Protocol (DSP) 2025-1-err2
 - Explanation of where and why IDSA deviates from a source, starting with "data space"
@@ -19,7 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 
-- Sources aligned with ISO/IEC 20151-1 with clause numbers, DSP 2025-1-err2 (ISO/IEC 26450) and DCP 1.0.1 (ISO/IEC 26451), each linked (#10)
+- Sources aligned with ISO/IEC 20151-1 with clause numbers and DSP 2025-1-err2 (ISO/IEC 26450), each linked (#10)
 - Definitions of data space and trust updated to ISO/IEC 20151-1
 - One template for all entries, with each note in its own paragraph (#8)
 - Entries in section D sorted alphabetically

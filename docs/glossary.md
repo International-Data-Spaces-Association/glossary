@@ -2,7 +2,7 @@
 
 This document is created to ensure consistent terminology across IDSA's documents.
 
-The definitions are aligned with the [ISO/IEC DIS 20151](https://www.iso.org/standard/86589.html) (to be published at the time of writing this document) and the [Dataspace Protocol (2025-1 release)](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/2025-1-err1/) where possible.
+The definitions are aligned with the [ISO/IEC IS 20151-1](https://www.iso.org/standard/86589.html) and the [Dataspace Protocol (2025-1 release)](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/2025-1-err1/) where possible.
 
 Additional notes are provided where different terms are used for the same concept across the two sources.
 
@@ -13,7 +13,7 @@ Additional notes are provided where different terms are used for the same concep
 A concrete [Policy](#policy) associated with a specific [Dataset](#dataset) that has been agreed between the [Provider](#provider) and [Consumer](#consumer). It is a result of a [Contract Negotiation](#contract-negotiation) defining the [Policy](#policy) agreed to for a [Dataset](#dataset).
 Please also see [data sharing contract]
 
-(Source: ISO/IEC DIS 20151)
+(Source: ISO/IEC DIS 20151-1)
 
 ## C
 
@@ -73,7 +73,7 @@ Data or a technical service that can be shared by a [Participant](#participant).
 
 [governance framework](#governance-framework) and supporting services to build [trustworthiness](#trustworthiness) and enable [data sharing](#data-sharing) through an agreed set of [Policies](#policy), semantic models, protocols and processes
 
-(Source: ISO/IEC DIS 20151)
+(Source: ISO/IEC DIS 20151-1)
 
 ### dataspace governance authority role
 
@@ -81,7 +81,7 @@ Data or a technical service that can be shared by a [Participant](#participant).
 
 set of activities provided by one or more parties that establishes, governs, manages and enforces the technical policies and business rules of a [dataspace](#dataspace)
 
-(Source: ISO/IEC 20151)
+(Source: ISO/IEC 20151-1)
 
 ### dataspace participant
 
@@ -90,7 +90,7 @@ set of activities provided by one or more parties that establishes, governs, man
 party that is acting in a [dataspace participant role](#dataspace-participant-role)
 
 Note 1 to entry: By being accepted to be a participant in the dataspace, the party agrees to the governance arrangements and therefore the policies of the dataspace.
-(Source: ISO/IEC 20151)
+(Source: ISO/IEC 20151-1)
 
 Please also see [Participant](#participant) definition sourced from Dataspace Protocol.
 
@@ -101,13 +101,13 @@ Please also see [Participant](#participant) definition sourced from Dataspace Pr
 set of activities within a [dataspace](#dataspace) for the purpose of [data sharing](#data-sharing) or related activities
 Note 1 to entry: Related activities can include auditing or observing roles that do not include data sharing or governance activities.
 
-(Source: ISO/IEC 20151)
+(Source: ISO/IEC 20151-1)
 
 ### data policy
 
 human and machine-readable set of rights and obligations regarding access and use of data
 
-(Source: ISO/IEC 20151)
+(Source: ISO/IEC 20151-1)
 
 ### Dataspace Protocol
 
@@ -131,7 +131,7 @@ Note 3 to entry: The way in which data is shared fundamentally influences the av
 needed in a data sharing agreement.
 (Source: ISO/IEC 23751:2022[4], 3.7, modified - removed 'or processing of')
 
-(Source: ISO/IEC 20151)
+(Source: ISO/IEC 20151-1)
 
 ### data sharing contract
 
@@ -141,7 +141,7 @@ Note 1 to entry: Data sharing contracts usually contain information about access
 data use.
 Note 2 to entry: A data sharing contract is usually much more specific than a data sharing agreement which is often broader and often at an organizational level.
 
-(Source: ISO/IEC 20151)
+(Source: ISO/IEC 20151-1)
 
 Please also see [Agreement](#agreement) for a related definition sourced from Dataspace Protocol.
 
@@ -150,7 +150,7 @@ Please also see [Agreement](#agreement) for a related definition sourced from Da
 Handling or dealing with data for a specific purpose
 (Source: ISO/IEC 5207:2024[5](en), 3.30, modified – Note 1 to entry removed)
 
-(Source: ISO/IEC 20151)
+(Source: ISO/IEC 20151-1)
 
 ## G
 
@@ -158,14 +158,14 @@ Handling or dealing with data for a specific purpose
 
 Human-based system comprising directing, overseeing and accountability (Source: ISO/IEC 38500:2024[6], 3.3)
 
-(Source: ISO/IEC 20151)
+(Source: ISO/IEC 20151-1)
 
 ### governance framework
 
 Strategies, policies, decision-making structures and accountabilities through which the organization’s [governance](#governance) arrangements operate
 (Source: ISO/IEC TR 38502:2017[7], 3.1)
 
-(Source: ISO/IEC 20151)
+(Source: ISO/IEC 20151-1)
 
 ## M
 
@@ -191,7 +191,7 @@ A member of one or more [Dataspace](#dataspace)s that provides and/or consumes [
 
 (Source: Dataspace Protocol)
 
-Please also see [dataspace participant](#dataspace-participant) definition sourced from ISO/IEC 20151.
+Please also see [dataspace participant](#dataspace-participant) definition sourced from ISO/IEC 20151-1.
 
 ### Participant Agent
 
@@ -233,10 +233,10 @@ A set of allowable [Message Type](#message-type) sequences defined as a state ma
 
 Decision by an entity to assume that a product, service or entity will behave as expected for a given circumstance
 
-(Source: ISO/IEC 20151)
+(Source: ISO/IEC 20151-1)
 
 ### trustworthiness
 
 set of verifiable evidence that can be used to form [trust](#trust)
 
-(Source: ISO/IEC 20151)
+(Source: ISO/IEC 20151-1)
