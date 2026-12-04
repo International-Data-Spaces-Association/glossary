@@ -6,7 +6,6 @@ The definitions are aligned with the following sources where possible:
 
 - [ISO/IEC IS 20151-1](https://www.iso.org/standard/86589.html) Dataspace concepts and characteristics (under publication)
 - [Dataspace Protocol (DSP), release 2025-1-err2](https://eclipse-dataspace-protocol-base.github.io/DataspaceProtocol/2025-1-err2/), ISO/IEC FDIS 26450
-- [Decentralized Claims Protocol (DCP), version 1.0.1](https://eclipse-dataspace-dcp.github.io/decentralized-claims-protocol/v1.0.1/), ISO/IEC IS 26451
 
 Terms taken from ISO/IEC IS 20151-1 are written in lower case, following ISO practice. Terms taken from the DSP are capitalized, following that specification. Where the sources use different terms for related concepts, the entries refer to each other.
 
@@ -96,7 +95,7 @@ See also: [Policy](#policy), [access policy](#access-policy), [usage policy](#us
 
 ### data sharing
 
-&lt;dataspace&gt; (definition of data sharing in the context of data spaces) 
+&lt;dataspace&gt; (definition of data sharing in the context of data spaces)
 
 access to the same data by more than one authorized entity
 
