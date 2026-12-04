@@ -5,7 +5,45 @@ on:
 permissions:
   contents: read
 jobs:
-  quality:
-    uses: International-Data-Spaces-Association/.github/.github/workflows/reusable-pr-quality.yml@main
-    with:
-      content_dir: ${{ vars.CONTENT_DIR }}
+  lint:
+    name: Markdown Lint
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Markdownlint
+        uses: DavidAnson/markdownlint-cli2-action@v15
+        with:
+          globs: |
+            docs/**/*.md
+
+  linkcheck:
+    name: Broken Link Check
+    runs-on: ubuntu-latest
+    # Non-blocking: reports broken links as a hint without failing the PR.
+    continue-on-error: true
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Cache lychee
+        uses: actions/cache@v4
+        with:
+          path: .lycheecache
+          key: lychee-${{ runner.os }}-${{ hashFiles('.lychee.toml') }}
+
+      - name: Run lychee
+        uses: lycheeverse/lychee-action@v1
+        with:
+          args: >-
+            --config .lychee.toml
+            --no-progress
+            --accept 200,206,301,302,429
+            docs
